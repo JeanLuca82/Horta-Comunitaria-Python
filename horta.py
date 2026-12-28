@@ -5,7 +5,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import ttk, messagebox
 
-# Valores de planejamento a partir do transplante para o canteiro.
+# Valores de planejamento a partir do plantio para o canteiro.
 CATALOGO = {
     "Cebolinha": {"dias": 60, "adubacao": [15, 30, 45],
                   "nota": "Primeiro corte estimado. A cebolinha pode rebrotar."},
